@@ -31,4 +31,4 @@ AI moves fast. But speed without accountability creates risk. We help teams move
 
 Whether you're building something new or reviewing what you've already shipped, we'd love to help.
 
-📬 [Get in touch](https://dotyourai.com)
+📬 [Get in touch](https://dotyour.ai)
